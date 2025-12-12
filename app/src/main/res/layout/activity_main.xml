@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:gravity="center"
+	android:background="#FF202124">
+
+	<EditTextCustom
+		android:layout_marginLeft="10dp"
+		android:layout_marginRight="10dp"
+		android:layout_marginTop="10dp"
+		android:layout_width="match_parent"
+		android:ems="10"
+		android:layout_height="50dp"
+		android:hint="Enter The Country Code"
+		android:gravity="center"
+		android:id="@+id/countrycode"
+		android:textColor="#FF000000"
+		android:textColorHint="#FF000000"
+		android:inputType="number"/>
+
+	
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal">
+		<ImageButton
+			android:id="@+id/select"
+			android:layout_marginRight="-60dp"
+			style="?android:buttonBarButtonStyle"
+			android:paddingBottom="5dp"
+			android:src="@drawable/con"
+			android:layout_marginTop="10dp"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content" />
+		
+		<EditTextCustom
+			android:layout_width="match_parent"
+			android:inputType="phone"
+			android:layout_height="50dp"
+			android:ems="10"
+			android:layout_marginLeft="10dp"
+			android:layout_marginRight="10dp"
+			android:layout_marginTop="10dp"
+			android:hint="Enter The Number"
+			android:gravity="center"
+			android:textColorHint="#FF000000"
+			android:textColor="#FF000000"
+			android:id="@+id/nu"/>
+		
+	</LinearLayout>
+	
+	<AutoComplete
+		android:layout_marginLeft="10dp"
+		android:layout_marginRight="10dp"
+		android:layout_marginTop="10dp"
+		android:layout_width="match_parent"
+		android:ems="10"
+		android:layout_height="wrap_content"
+		android:hint="Enter Your Message"
+		android:gravity="center"
+		android:textColor="#FF000000"
+		android:textColorHint="#FF000000"
+		android:id="@+id/message"
+		android:minHeight="150dp"/>
+	
+	<Button
+		android:layout_width="match_parent"
+		style="?android:attr/buttonStyleSmall"
+		android:layout_height="wrap_content"
+		android:text="Send"
+		android:layout_marginLeft="10dp"
+		android:layout_marginRight="10dp"
+		android:drawableLeft="@drawable/send"
+		android:layout_marginTop="10dp"
+		android:gravity="center"
+		android:id="@+id/send"
+		android:textColor="#FF000000"/>
+	<Button
+		android:layout_width="match_parent"
+		style="?android:attr/buttonStyleSmall"
+		android:layout_height="wrap_content"
+		android:text="Share Link"
+		android:layout_marginLeft="10dp"
+		android:layout_marginRight="10dp"
+		android:drawableLeft="@drawable/link"
+		android:layout_marginTop="10dp"
+		android:gravity="center"
+		android:id="@+id/share"
+		android:textColor="#FFFFFFFF"/>
+	<Button
+		android:layout_width="wrap_content"
+		style="?android:attr/buttonStyleSmall"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="20dp"
+		android:id="@+id/tst"
+		android:textColor="#ff000000"
+		android:drawableRight="@drawable/ic_clear"
+		android:layout_marginLeft="10dp"
+		android:layout_marginRight="10dp"/>
+
+	<Blink
+		android:id="@+id/authour"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="Released By Subham :)"
+		android:textColor="#FFFF0000"
+		android:layout_marginTop="20dp"/>
+
+</LinearLayout>
+

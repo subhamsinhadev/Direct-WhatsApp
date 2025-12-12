@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <item
+		android:visible="false"
+        android:id="@+id/exit"
+        android:icon="@drawable/c"
+        android:showAsAction="always"
+        android:title="Exit"/>
+    <item
+        android:id="@+id/about"
+        android:icon="@drawable/c"
+        android:title="About"/>
+	
+	<item
+        android:id="@+id/help"
+        android:icon="@drawable/c"
+        android:title="Help"/>
+	<item
+        android:id="@+id/Email"
+        android:icon="@drawable/c"
+        android:title="Email"/>
+	<item
+        android:id="@+id/Share"
+        android:icon="@drawable/c"
+        android:title="Share"/>
+</menu>
